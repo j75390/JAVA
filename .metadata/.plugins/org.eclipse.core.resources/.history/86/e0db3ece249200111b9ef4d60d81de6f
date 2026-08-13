@@ -1,0 +1,25 @@
+package com.office.cal;
+
+public class Calculator {
+	
+	void claculateAdd(int n1, int n2) {
+		System.out.println("[Calculator] claculateAdd() CALLED!!");
+		System.out.println("n1 + n2 = " + (n1 + n2));
+	}
+	
+	void claculateSub(int n1, int n2) {
+		System.out.println("[Calculator] claculateSub() CALLED!!");
+		System.out.println("n1 - n2 = " + (n1 - n2));
+	}
+	
+	void claculateMul(int n1, int n2) {
+		System.out.println("[Calculator] claculateMul() CALLED!!");
+		System.out.println("n1 * n2 = " + (n1 * n2));
+	}
+	
+	void claculateDiv(int n1, int n2) {
+		System.out.println("[Calculator] claculateDiv() CALLED!!");
+		System.out.println("n1 / n2 = " + (n1 / (float) n2));
+	}
+
+}

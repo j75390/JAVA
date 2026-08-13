@@ -1,0 +1,37 @@
+package com.office.ex;
+
+import java.util.Scanner;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		Scanner scanner = new Scanner(System.in);
+		
+		System.out.print("Enter ID & PW");
+		String id = scanner.nextLine();
+		String pw = scanner.nextLine();
+		String mail = scanner.nextLine();
+		
+		
+		// id, pw
+		AutenticationDto autenticationDto = new AutenticationDto();
+		autenticationDto.setId(id);
+		autenticationDto.setPw(pw);
+		
+		AutenticationByIdPw	autenticationByIdPw = new AutenticationByIdPw();
+		autenticationByIdPw.autentication(autenticationDto);
+		
+		// id, pw, mail
+		AutenticationDto autenticationDto2 = new AutenticationDto();
+		autenticationDto2.setId(id);
+		autenticationDto2.setPw(pw);
+		autenticationDto2.setMail(mail);
+		
+		AutenticationByIdPwMail autenticationByIdPwMail = new AutenticationByIdPwMail();
+		autenticationByIdPwMail.autentication(autenticationDto2);
+		
+		scanner.close();
+	}
+	
+}

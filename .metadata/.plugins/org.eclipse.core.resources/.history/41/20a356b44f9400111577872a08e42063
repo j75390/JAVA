@@ -1,0 +1,13 @@
+package com.office.example;
+
+public class Student {
+
+	// 속성 == 멤버 필드
+	String name;
+	int grade;
+	int age;
+	String major;
+	
+	// 기능 == 멤버 메서드
+	
+}

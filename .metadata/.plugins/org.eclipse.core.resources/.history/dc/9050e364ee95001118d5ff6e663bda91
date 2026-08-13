@@ -1,0 +1,60 @@
+package com.office.ex.controller;
+
+import java.util.Scanner;
+
+import com.office.ex.System.CoolingSystem;
+
+public class CoolingController {
+
+	private CoolingSystem coolingSystem;
+	
+	public CoolingController(CoolingSystem coolingSystem) {
+		this.coolingSystem = coolingSystem;
+		
+	}
+	
+	public void control() {
+		
+		Scanner scanner = new Scanner(System.in);
+		
+		boolean systemFlag = true;
+		
+		while(systemFlag) {
+			
+			System.out.println("====== CoolingController ======");
+			System.out.println("1. 전원 ON");
+			System.out.println("2. 전원 OFF");
+			System.out.println("3. 온도 설정");
+			System.out.println("4. 시스템 정보 출력");
+			System.out.println("5. 종료");
+			
+			int menu = scanner.nextInt();
+			
+			switch(menu) {
+				case 1:
+					coolingSystem.setPower(true);
+					break;
+				case 2:
+					coolingSystem.setPower(false);
+					break;
+				case 3:
+					System.out.print("설정할 온도를 입력하세요: ");
+					int temperature = scanner.nextInt();
+					coolingSystem.setTargetTemperature(temperature);
+					break;
+				case 4:
+					coolingSystem.printSystemInformation();
+					break;
+				case 5:
+					systemFlag = false;
+					break;
+				default:
+					System.out.println("잘못된 입력입니다.");
+			}
+			
+		}
+		
+		
+	}
+	
+}

@@ -1,0 +1,32 @@
+package com.office.ex;
+
+import java.util.Scanner;
+
+public class MainClass {
+	
+	public static void main(String[] args) {
+		
+		Turtle turtle = new Turtle();
+		Rabbit rabbit = new Rabbit();
+		
+		Scanner scanner = new Scanner(System.in);
+		int selectedNumber = scanner.nextInt();
+		
+		switch (selectedNumber) {
+		case 1:			// run
+			turtle.run();
+			rabbit.run();	
+			break;
+				
+		case 2:			// stop
+
+			
+			turtle.stop();
+			break;
+		}
+		
+		scanner.close();
+		
+	}
+
+}

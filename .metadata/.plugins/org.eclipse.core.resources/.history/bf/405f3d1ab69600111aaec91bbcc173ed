@@ -1,0 +1,22 @@
+package com.office.ex;
+
+public class ChildRestaurant extends PapaRestaurant {
+
+	final int PAPA = 1;		// 아빠가 만든 볶음밥
+	final int ME = 2;		// 아들이 만든 볶음밥
+	
+	@Override
+	public void makeBokkeumbap(int family) {
+		
+//		super.makeBokkeumbap();		// 부모 클래스를 호출하여 부모 클래스의 메서드를 실행한다.
+		
+		System.out.println("[ChildRestaurant] makeBokkeumbap()");
+	}
+	
+	/*
+//	@Override		// 오버라이딩 - 부모 클래스의 메서드를 재정의(덮어쓰기) 한다는 의미
+	public void makeBokkeumbap() {
+		System.out.println("[ChildRestaurant] makeBokkeumbap()");
+	*/
+		
+}

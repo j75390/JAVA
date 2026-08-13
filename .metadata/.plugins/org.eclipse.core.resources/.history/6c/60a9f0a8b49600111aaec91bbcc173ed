@@ -1,0 +1,9 @@
+package com.office.ex;
+
+public class ChildRestaurant extends PapaRestaurant {
+	
+	public void makeBokkeumbap() {
+		System.out.println("[ChildRestaurant] makeBokkeumbap()");
+	}
+	
+}

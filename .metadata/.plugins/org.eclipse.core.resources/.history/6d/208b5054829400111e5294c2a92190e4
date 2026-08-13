@@ -1,0 +1,16 @@
+package com.office.member;
+
+import java.util.ArrayList;
+
+public class MemberDao {
+
+	ArrayList<MemberDto> memberDB = new ArrayList<MemberDto>();
+	
+	public void insertMember(MemberDto memberDto) {
+		System.out.println("[MemberDao] insertMember()");
+		
+		memberDB.add(memberDto);
+		
+	}
+	
+}

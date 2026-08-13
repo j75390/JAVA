@@ -1,0 +1,22 @@
+package com.office.main;
+
+import com.office.member.MemberService;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		//메인 실행기
+		// 3개 연동
+		// MemberService 객체 생성
+		// MemberDto 객체 생성
+		// MemberService 객체의 registerMember() 메서드 호출
+		MemberService memberService = 
+				new MemberService();
+		
+		memberService.registerMember(null);
+		
+		
+	}
+	
+}

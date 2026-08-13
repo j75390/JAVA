@@ -1,0 +1,9 @@
+package com.office.example;
+
+public class Example003 {
+
+	public static void main(String[] args) {
+		
+	}
+	
+}

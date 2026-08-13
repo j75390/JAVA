@@ -1,0 +1,16 @@
+package com.office.ex;
+
+public class Service {
+
+	public void doAutentication(int num) {
+		
+		switch(num) {
+		case 1:
+				
+			AutenticationByIdPw autenticationByIdPw = 
+				new AutenticationByIdPw();
+			autenticationByIdPw.autentication(autenticationDto);
+		}
+	}
+	
+}

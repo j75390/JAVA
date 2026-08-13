@@ -1,0 +1,27 @@
+package com.office.cal;
+
+public class MainCalss {
+
+	public static void main(String[] args) {
+		
+		Calculator calculator = new Calculator();
+		
+		calculator.claculateAdd(10, 20);
+		calculator.claculateSub(10, 20);
+		calculator.claculateMul(10, 20);
+		calculator.claculateDiv(10, 20);
+		
+		while(true) {
+			System.out.println("1.덧셈 	2.뺄셈	 3.곱셈	 4.나눗셈   99.시스템종료");
+			
+			Scanner scanner = new Scanner(System.in);
+			int userSelectedMenuNunber = scanner.nextInt();
+			
+			
+			scanner.close();
+			
+		}
+		
+	}
+	
+}

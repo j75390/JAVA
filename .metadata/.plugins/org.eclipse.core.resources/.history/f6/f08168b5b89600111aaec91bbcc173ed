@@ -1,0 +1,16 @@
+package com.office.inter;
+
+public class Child implements Parent {
+
+	@Override	// 인터페이스를 상속받은 클래스는 반드시 추상메서드를 구현해야 한다.
+	public void doPrint() {
+		System.out.println("Child doPrint() 실행");
+	}
+
+	@Override
+	public void doRun() {
+		System.out.println("Child doRun() 실행");
+	}
+
+
+}

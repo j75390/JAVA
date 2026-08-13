@@ -1,0 +1,16 @@
+package com.office.inter;
+
+public class Child implements Parent {
+
+	@Override
+	public void doPrint() {
+
+	}
+
+	@Override
+	public void doRun() {
+
+	}
+
+
+}

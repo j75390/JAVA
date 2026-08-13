@@ -1,0 +1,19 @@
+package com.office.oddeven;
+
+public class ScoreService {
+	
+	// 학급 총점 & 평점 기능
+	
+	// 총점
+	public int getTotalScore(int[] scores) {
+		int total = 0;
+		for (int score : scores) {
+			total += score;
+		}
+		return total;
+	}
+	
+	// 평균
+	
+
+}

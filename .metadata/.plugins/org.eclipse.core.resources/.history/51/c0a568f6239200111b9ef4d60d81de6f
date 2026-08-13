@@ -1,0 +1,9 @@
+package com.office.cal;
+
+public class Calculator {
+	
+	void claculateAdd(int n1, int n2) {
+		System.out.println("[Calculator] claculateAdd() " CALLED!!);
+	}
+
+}

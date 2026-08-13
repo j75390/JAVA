@@ -1,0 +1,35 @@
+package com.office.example;
+
+public class Student {
+
+	// 생성자(Constructor)	<--- 기본 생성자(Default Constructor)
+	public Student() {
+		System.out.println("Student Costructor CALLED!!");
+		
+		// 생성자를 이용한 초기화
+		// ***** 이렇게 디폴트 생성자에서 멤버 필드를 초기화 하게 되면
+		//		 이제 디폴트 생성자는 더이상 '디폴트 생성자'가 아니에요.
+		//		 이제 부터는 일반 생성자라고 합니다.
+		name = "홍길동";
+		grade = 1;
+		age = 20;
+		major = "computer";
+	
+	}
+	
+	// 속성 == 멤버 필드
+	String name;
+	int grade;
+	int age;
+	String major;
+	
+	// 기능 == 멤버 메서드
+	public void printInfo() {
+		System.out.println("Name: " + name);
+		System.out.println("Grade: " + grade);
+		System.out.println("Age: " + age);
+		System.out.println("Major: " + major);
+		
+	}
+	
+}

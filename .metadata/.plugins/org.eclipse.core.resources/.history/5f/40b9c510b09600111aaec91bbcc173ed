@@ -1,0 +1,9 @@
+package com.office.ex;
+
+public class ParentClass {
+	
+	private void print() {
+		system.out.println("ABCDEFG");
+	}
+
+}

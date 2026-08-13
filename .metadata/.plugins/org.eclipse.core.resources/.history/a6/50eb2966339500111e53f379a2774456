@@ -1,0 +1,35 @@
+package com.office.dw;
+
+import java.util.ArrayList;
+
+public class TempClass {
+	
+	public static void main(String[] args) {
+		
+		ArrayList<Integer> list = new ArrayList<Integer>();
+		
+		// 데이터 추가
+		nums.add(10);
+		nums.add(20);
+		nums.add(30);
+		
+		// 데이터 조회
+		nums.get(0); // 10
+		nums.get(1); // 20
+		nums.get(2); // 30
+		
+		// 데이터 삭제
+		nums.remove(0);
+		nums.remove(1);
+		nums.remove(2);
+		
+		// 크기 조회
+		nums.size(); // 0
+		
+		Vector<Integer> vector = new Vector<Integer>();
+		
+		
+		
+	}
+
+}

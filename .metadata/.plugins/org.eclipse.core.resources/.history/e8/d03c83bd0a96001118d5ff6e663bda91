@@ -1,0 +1,14 @@
+package com.office.member;
+
+public class MemberService {
+
+	// 멤버 서비스 기능구현
+	
+	public void registerMember(MemberDto member) {
+		// 회원 등록 로직 구현
+		System.out.println("회원 등록: " + member);
+		
+		System.out.println("회원 이름: " + member.name);
+	}
+	
+}

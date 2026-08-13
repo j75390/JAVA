@@ -1,0 +1,9 @@
+package com.office.ex;
+
+public class Calculator {
+
+	public void addcal() {
+
+	}
+	
+}

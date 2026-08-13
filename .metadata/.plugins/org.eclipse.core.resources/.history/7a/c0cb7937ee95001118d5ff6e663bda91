@@ -1,0 +1,18 @@
+package com.office.ex.controller;
+
+public class CoolingController {
+
+	private CoolingSystem coolingSystem;
+	
+	public CoolingController(CoolingController coolingSystem) {
+		this.coolingSystem = coolingSystem;
+		
+	}
+	
+	public void control() {
+		
+		Scanner scanner = new Scanner(System.in);
+		
+	}
+	
+}

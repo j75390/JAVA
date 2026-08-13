@@ -1,0 +1,10 @@
+package com.office.ex;
+
+public class AutenticationByIdPwMail implements IAutentication {
+
+	@Override
+	public void autentication(String id, String pw) {
+		// TODO Auto-generated method stub
+	}
+
+}

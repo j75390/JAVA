@@ -1,0 +1,12 @@
+package com.office.main;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		//메인 실행기
+		MemberController memberController = new MemberController();
+		
+	}
+	
+}

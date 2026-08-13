@@ -1,0 +1,16 @@
+package com.office.example;
+
+public class Example003 {
+
+	public static void main(String[] args) {
+		
+		Car car01 = new Car();
+//		car01.goForward();
+//		car01.goBack();
+//		car01.doStop();
+		
+		car01.testDrive();
+		
+	}
+	
+}

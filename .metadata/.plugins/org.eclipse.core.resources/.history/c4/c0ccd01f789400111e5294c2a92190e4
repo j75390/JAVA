@@ -1,0 +1,15 @@
+package com.office.example;
+
+import java.util.ArrayList;
+
+public class Example005 {
+
+	public static void main(String[] args) {
+		
+		// 1. 학생 등록 - 3명
+		ArrayList<DWStudent> dwStudents = new ArrayList<>();
+		
+		DWStudent student1 = new DWStudent("박찬호", 20);
+	}
+	
+}

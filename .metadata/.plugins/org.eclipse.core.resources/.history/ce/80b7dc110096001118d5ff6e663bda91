@@ -1,0 +1,19 @@
+package com.office.oddeven;
+
+import com.office.score.OddEven;
+
+public class ScoreController {
+	
+	public static void main(String[] args) {
+		ScoreService scoreService = new ScoreService();
+		int[] scores = {85, 90, 78, 92, 88};
+		
+		int totalScore = scoreService.getTotalScore(scores);
+		System.out.println("총점: " + totalScore);
+		
+		OddEven oddEven = new OddEven();
+		String result = oddEven.checkOddEven(totalScore);
+		System.out.println("총점은 " + result + "입니다.");
+	}
+
+}

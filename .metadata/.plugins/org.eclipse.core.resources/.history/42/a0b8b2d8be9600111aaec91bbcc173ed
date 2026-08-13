@@ -1,0 +1,18 @@
+package com.toyoffice.toy;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		// Teddybear 객체 생성
+		Teddybear teddybear = new Teddybear();
+		
+		// 걷다
+		teddybear.doWalk();
+		
+		// 말하다
+		teddybear.doSpeach();
+		
+	}
+	
+}

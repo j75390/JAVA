@@ -1,0 +1,13 @@
+package com.toyoffice.toy;
+
+public class Teddybear {
+
+	// 걷다
+	public void dowalk() {
+		System.out.println("Teddybear walking");
+	}
+	
+	
+	// 말하다
+	
+}

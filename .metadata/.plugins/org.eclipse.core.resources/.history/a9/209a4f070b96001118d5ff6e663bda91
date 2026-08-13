@@ -1,0 +1,17 @@
+package com.office.main;
+
+import com.office.member.MemberService;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		MemberService memberService = 
+				new MemberService();
+		
+		memberService.registerMember(null);
+		
+		
+	}
+	
+}

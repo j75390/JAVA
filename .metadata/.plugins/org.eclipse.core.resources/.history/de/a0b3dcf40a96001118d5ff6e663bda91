@@ -1,0 +1,8 @@
+package com.office.member;
+
+public class MemberService {
+
+	// 멤버 등록 기능
+		
+	}
+}

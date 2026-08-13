@@ -1,0 +1,13 @@
+package com.office.example;
+
+public class ClassEx001 {
+
+	public static void main(String[] args) {
+		
+		// 멤버 변수 == 속성 == attribute
+		
+		// 멤버 메서드 == 기능 == method
+		
+	}
+	
+}

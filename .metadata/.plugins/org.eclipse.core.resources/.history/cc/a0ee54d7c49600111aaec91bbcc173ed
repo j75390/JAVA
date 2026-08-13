@@ -1,0 +1,10 @@
+package com.office.ex;
+
+public class AutenticationByIdPw {
+
+	public void autentication() {
+		
+		// gildong, 1234 이면 인증 완료
+	}
+	
+}

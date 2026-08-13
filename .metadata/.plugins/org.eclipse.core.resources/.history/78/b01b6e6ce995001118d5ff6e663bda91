@@ -1,0 +1,12 @@
+package com.office.ex.main;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		coolingController coolingSystem = 
+				new CoolingController();
+		
+	}
+	
+}

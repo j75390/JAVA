@@ -1,0 +1,16 @@
+package com.office.ex;
+
+public class AutenticationByIdPw {
+
+	public void autentication() {
+		
+		// gildong, 1234 이면 인증 완료
+		if (id.equals("gildong") && pw.equals("1234")) {
+			System.out.println("인증 완료");
+		} else {
+			System.out.println("인증 실패");
+		}
+		
+	}
+	
+}

@@ -1,0 +1,10 @@
+package com.office.ex;
+
+public class DivCal implements ICal {
+
+	public void divCal(int n1, int n2) {
+		System.out.println("Result: " + (n1 / (float) n2));
+
+	}
+	
+}

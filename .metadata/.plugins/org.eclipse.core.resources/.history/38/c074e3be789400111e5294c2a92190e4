@@ -1,0 +1,32 @@
+package com.office.example;
+
+import java.util.ArrayList;
+
+public class Example005 {
+
+	public static void main(String[] args) {
+		
+		// 1. 학생 등록 - 3명
+		ArrayList<DWStudent> dwStudents = new ArrayList<>();
+		
+		DWStudent student1 = new DWStudent("박찬호", 20);
+		dwStudents.add(student1);
+		
+		DWStudent student2 = new DWStudent("박지성", 25);
+		dwStudents.add(student2);
+		
+		DWStudent student3 = new DWStudent("박세리", 26);
+		dwStudents.add(student3);
+		
+		// 박지성 학생 정보를 찾기
+		for (int i = 0; i < dwStudents.size(); i++) {
+			DWStudent student = dwStudents.get(i);
+			if (student.name.equals("박지성")) {
+				System.out.println("학생 이름: " + student.name + ", 나이: " + student.age);
+				break;
+			}
+		}
+		
+	}
+	
+}

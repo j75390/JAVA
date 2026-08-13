@@ -1,0 +1,13 @@
+package com.office.example;
+
+public class Student {
+
+	int id;
+	String name;
+	
+	void insertRecord(int id, String name) {
+		this.id = id;
+		this.name = name;
+	}
+	
+}

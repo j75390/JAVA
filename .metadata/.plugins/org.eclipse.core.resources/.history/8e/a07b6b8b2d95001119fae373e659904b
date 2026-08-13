@@ -1,0 +1,70 @@
+package com.office.dw;
+
+import java.util.ArrayList;
+
+public class MemberDao {
+
+	ArrayList<MemberDto> memberDB = new ArrayList<MemberDto>();
+	
+	public void insertNewMember(MemberDto memberDto) {
+		System.out.println("[MemberDao] insertNewMember()");
+		
+		memberDB.add(memberDto);
+		
+	}
+
+	public MemberDto selectMemberDtoByMemId(String memId) {
+		System.out.println("[MemberDao] selectMemberDtoByMemId()");
+		
+		System.out.println("memberDB.size() : " + memberDB.size());
+		
+		for (int i = 0; i < memberDB.size(); i++) {
+			MemberDto dto = memberDB.get(i);
+			if (dto.memId.equals(memId)) {
+				return dto;
+			}
+		}
+		
+		return null;
+		
+	}
+
+	public void updateMemberForMailAndPhone(MemberDto memberDto) {
+		System.out.println("[MemberDao] updateMemberForMailAndPhone()");
+		
+		for (int i = 0; i < memberDB.size(); i++) {
+			MemberDto dto = memberDB.get(i);
+			if (dto.memId.equals(memberDto.memId)) {
+				dto.memMail = memberDto.memMail;
+				dto.memPhone = memberDto.memPhone;
+				
+				System.out.println("Mail: " + dto.memMail);
+				System.out.println("Phone: " + dto.memPhone);
+				
+				break;
+				
+			}
+		}
+		
+	}
+	
+	public void deleteMemberByMemId(String memId) {
+		System.out.println("[MemberDao] deleteMemberByMemId()");
+		
+		for (int i = 0; i < memberDB.size(); i++) {
+			MemberDto dto = memberDB.get(i);
+			if (dto.memId.equals(memId)) {
+				memberDB.remove(i);
+				break;
+			}
+		}
+		
+	}
+
+}
+
+
+
+
+
+

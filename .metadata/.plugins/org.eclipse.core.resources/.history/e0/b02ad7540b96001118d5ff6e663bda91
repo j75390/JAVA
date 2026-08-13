@@ -1,0 +1,25 @@
+package com.office.main;
+
+import com.office.member.MemberDto;
+import com.office.member.MemberService;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		MemberService memberService = 
+				new MemberService();
+		
+		// 회원 등록 테스트
+		MemberDto member = new MemberDto();
+		member.name = "홍길동";
+		member.age = 30;
+		
+		memberService.registerMember(member);
+		
+		// 회원 점수 등록 테스트
+		
+		
+	}
+	
+}

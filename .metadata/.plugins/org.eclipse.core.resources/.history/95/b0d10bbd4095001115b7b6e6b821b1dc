@@ -1,0 +1,11 @@
+package com.office.ex;
+
+public class Turtle {
+
+	public void run() {
+		System.out.println("[Turtle] run()");
+		
+		System.out.println("느릿 느릿~");
+	}
+	
+}

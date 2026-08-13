@@ -1,0 +1,26 @@
+package com.office.example;
+
+public class Example002 {
+
+	public static void main(String[] args) {
+		
+		// 1번째 학생
+		// 1학년, 1반, 5번, "박찬호", false
+//		OurStudent ourstudent01 = new OurStudent();
+//		ourstudent01.grade = 1;
+//		ourstudent01.classNo = 1;
+//		ourstudent01.studentNo = 5;
+//		ourstudent01.studentName = "박찬호";
+//		ourstudent01.absence = false;
+		
+//		ourstudent01.printInfo();
+		
+		OurStudent ourstudent01 = new OurStudent(1, 1, 5, "박찬호", false);
+		ourstudent01.printInfo();
+		
+		OurStudent ourstudent02 = new OurStudent(1, 2, 5, "박지성", flase);
+		ourstudent01.printInfo();
+		
+	}
+	
+}

@@ -1,0 +1,12 @@
+package com.office.example;
+
+public class ArrayClass {
+	
+	public static void main(String[] args) {
+		
+		int[] nums = new int[5];
+		System.out.println("nums[0]: " + nums[0]);
+		
+	}
+
+}

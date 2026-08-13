@@ -1,0 +1,16 @@
+package com.office.main;
+
+import com.office.member.MemberService;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		//메인 실행기
+		MemberService memberService = 
+				new MemberService();
+		
+		
+	}
+	
+}

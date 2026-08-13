@@ -1,0 +1,15 @@
+package com.office.example;
+
+public class Example001 {
+
+	public static void main(String[] args) {
+
+		/*
+		 * 객체 초기화
+		 * 클래스에서 생성된 객체의 초기화를 담당하는 메서드를 생성자라고 합니다.
+		 */
+		
+		
+	}
+	
+}

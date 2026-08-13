@@ -1,0 +1,15 @@
+package com.office.ex.controller;
+
+import java.util.Scanner;
+
+public class PayController {
+
+	public void execute() {
+		
+		Scanner scanner = new Scanner(System.in);
+		
+		scanner.close();
+		
+	}
+	
+}

@@ -1,0 +1,33 @@
+package com.office.cal;
+
+public class Calculator {
+	
+	void claculateAdd(int n1, int n2) {
+		System.out.println("[Calculator] claculateAdd() CALLED!!");
+		
+		Calculator calculatorAdd = new Calculator();
+		
+	}
+	
+	void claculateSub(int n1, int n2) {
+		System.out.println("[Calculator] claculateSub() CALLED!!");
+		
+		Calculator calculatorSub = new Calculator();
+		
+	}
+	
+	void claculateMul(int n1, int n2) {
+		System.out.println("[Calculator] claculateMul() CALLED!!");
+		
+		Calculator calculatorMul = new Calculator();
+		
+	}
+	
+	void claculateDiv(int n1, int n2) {
+		System.out.println("[Calculator] claculateDiv() CALLED!!");
+		
+		Calculator calculatorDiv = new Calculator();
+		
+	}
+
+}

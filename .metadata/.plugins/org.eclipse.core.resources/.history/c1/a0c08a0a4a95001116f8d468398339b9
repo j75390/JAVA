@@ -1,0 +1,9 @@
+package com.office.ex.controller;
+
+public class PayController {
+
+	public void execute() {
+		System.out.println("PayController execute() 호출");
+	}
+	
+}

@@ -1,0 +1,7 @@
+package com.office.score;
+
+public class OddEven {
+	
+	// 홀짝 판별기
+	
+}

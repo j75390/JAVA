@@ -1,0 +1,16 @@
+package com.office.example;
+
+public class OurStudent {
+
+	// 속성 ?
+	int grade;				// 학년
+	int classNo;			// 반번호
+	int studentNo;			// 개인번호
+	String studentName;		// 학생이름
+	boolean absence;		// 휴학구분
+	
+	// 생성자?
+	public OurStudent(int grade, int classNo, int studentNo, String studentName, boolean absence) {
+	}
+	
+}

@@ -1,0 +1,14 @@
+package com.office.ex.overloading;
+
+public class MainClass {
+
+	public static void main(String[] args) {
+		
+		Greet greet = new Greet();
+		greet.sayHello();
+		greet.sayHello("John");
+		greet.sayHello("John", "Doe");
+		
+	}
+	
+}
