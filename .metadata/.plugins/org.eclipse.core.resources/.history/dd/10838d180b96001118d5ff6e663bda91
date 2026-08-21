@@ -1,9 +1,0 @@
-package com.office.member;
-
-public class MemberDto {
-
-	// 회원 정보 DTO 클래스
-	String name;
-	int age;
-	
-}

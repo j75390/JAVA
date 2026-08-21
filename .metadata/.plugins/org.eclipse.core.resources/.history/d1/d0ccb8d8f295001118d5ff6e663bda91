@@ -1,9 +1,0 @@
-package com.office.ex.overloading;
-
-public class Greet {
-
-	public void printGreetWord() {
-		System.out.println("Hello");
-	}
-	
-}

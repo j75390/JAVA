@@ -1,9 +1,0 @@
-package com.office.ex.service;
-
-public class PayService {
-
-	Daeri daeri;
-	Gwajang gwajang;
-	Chajang chajang;
-	
-}

@@ -1,9 +1,0 @@
-package com.office.ex;
-
-public class AutenticationDto {
-	
-	private String id;
-	private String pw;
-	
-
-}

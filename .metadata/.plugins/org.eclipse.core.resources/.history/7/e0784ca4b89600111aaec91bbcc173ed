@@ -1,6 +1,0 @@
-package com.office.inter;
-
-public class Child implements Parent {
-
-
-}

@@ -1,7 +1,0 @@
-package com.office.oddeven;
-
-public class ScoreService {
-	
-	// 학급 총점 & 평점 기능
-
-}

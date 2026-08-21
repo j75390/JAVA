@@ -1,5 +1,0 @@
-package com.office.inter;
-
-public interface GrandParent {
-
-}

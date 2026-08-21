@@ -1,9 +1,0 @@
-package com.office.ex;
-
-public class Rabbit {
-	
-	public void run() {
-		System.out.println("[Rabbit] run");
-	}
-
-}

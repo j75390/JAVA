@@ -1,7 +1,0 @@
-package com.office.ex;
-
-public interface IAutentication {
-
-	Public void autentication(String id, String pw);
-	
-}

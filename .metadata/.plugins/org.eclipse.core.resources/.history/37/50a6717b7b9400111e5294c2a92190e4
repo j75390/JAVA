@@ -1,8 +1,0 @@
-package com.office.member;
-
-public class MemberDto {
-
-	String memId;
-	String memPw;
-	
-}
